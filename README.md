@@ -45,15 +45,13 @@ You install the app once. There is no account, no cloud and no pairing step.
 ## How it works
 
 ```mermaid
-flowchart LR
-  A[Pick files or Share] --> B[Copied into the app's outbox]
-  B --> C{Mac on this Wi-Fi?}
-  C -- no --> D[Wait and try again]
+flowchart TD
+  A[Pick files, or Share from another app] --> B[Kept in the app's outbox]
+  B --> C{Is my Mac on this Wi-Fi?}
+  C -- no --> D[Wait, then try again]
   D --> C
-  C -- yes --> E[Check the Mac's certificate]
-  E --> F[Send over TLS]
+  C -- yes --> F[Send, encrypted]
   F --> G[Dated folder in inbox/]
-  G --> H[drop.py tells you or your agent]
 ```
 
 - **Finding the Mac.** The receiver announces itself on the local network, so a changed address doesn't matter. The app tries the last address that worked first.
