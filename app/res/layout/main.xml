@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Send to your Mac"
+                android:textSize="28sp" android:textStyle="bold" android:textColor="@color/ink" android:accessibilityHeading="true"/>
+            <TextView android:id="@+id/link" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp"
+                android:text="Looking for your Mac" android:textSize="16sp" android:textColor="@color/soft" android:accessibilityLiveRegion="polite"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:orientation="horizontal" android:baselineAligned="false">
+                <Button android:id="@+id/photos" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="56dp"
+                    android:background="@drawable/choose" android:text="Photos, videos" android:textAllCaps="false" android:textSize="17sp" android:textColor="@color/ink" android:stateListAnimator="@null"/>
+                <Button android:id="@+id/files" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:minHeight="56dp" android:layout_marginStart="12dp"
+                    android:background="@drawable/choose" android:text="Other files" android:textAllCaps="false" android:textSize="17sp" android:textColor="@color/ink" android:stateListAnimator="@null"/>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="vertical"/>
+            <EditText android:id="@+id/note" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:minHeight="112dp"
+                android:background="@drawable/choose" android:padding="16dp" android:gravity="top|start" android:hint="Add a note (optional)" android:textColorHint="@color/soft"
+                android:inputType="textMultiLine|textCapSentences" android:textSize="17sp" android:textColor="@color/ink"/>
+            <LinearLayout android:id="@+id/waiting" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:orientation="vertical"/>
+        </LinearLayout>
+    </ScrollView>
+    <Button android:id="@+id/send" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="60dp" android:layout_margin="20dp"
+        android:background="@drawable/send" android:text="Send" android:textAllCaps="false" android:textSize="19sp" android:textStyle="bold" android:textColor="@color/on_accent" android:stateListAnimator="@null"/>
+</LinearLayout>

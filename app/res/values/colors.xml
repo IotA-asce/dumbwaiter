@@ -1,0 +1,10 @@
+<resources>
+    <color name="page">#F4F5F2</color>
+    <color name="field">#FFFFFF</color>
+    <color name="edge">#C9CEC6</color>
+    <color name="ink">#1C231F</color>
+    <color name="soft">#59635C</color>
+    <color name="accent">#1F5C46</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="warn">#9A4A12</color>
+</resources>

@@ -1,0 +1,11 @@
+# Pairing keys, received files and built apps. The APK contains the pairing key.
+private/
+inbox/
+app/build/
+*.apk
+
+implement/
+documentation/
+memory/
+__pycache__/
+.DS_Store
