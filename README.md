@@ -147,7 +147,7 @@ The project began as "Phone Drop", and some internal names, such as the package 
 - The Mac has to be awake to receive.
 - Both must be on the same network. Guest networks often keep devices apart.
 - The receiver refuses a send that would leave the Mac with less than 3 GB free.
-- Tested so far on one phone, a Galaxy S23 Ultra: a picture with a note sent from inside the app. The Share menu and waiting for Wi-Fi are built but not yet proven on a phone.
+- Tested so far on one phone, a Galaxy S23 Ultra: a picture with a note sent from inside the app, and pictures and a link sent from the Share menu. Waiting for Wi-Fi is built but not yet proven on a phone.
 
 If you want general file sharing between many kinds of device, look at [LocalSend](https://localsend.org) first. Dumbwaiter is for one narrower thing: getting files and a note to a known folder without touching the Mac.
 
